@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "profile": "conceptual",
+  "id": "error-normalisation",
+  "name": "Error Normalisation",
+  "description": "A synchronous stateless library that validates and classifies error definitions, returns safe error views and message references, qualifies retry advice and formats standard errors. The source retains outcome, disclosure and recovery decisions.",
+  "kind": "library",
+  "subtype": "stateless",
+  "classification": "technical",
+  "ownership": "none",
+  "designRecord": "docs/libraries/error-normalisation/stateless-library-record.md",
+  "provides": [
+    {
+      "id": "resolve-definition",
+      "type": "service",
+      "description": "Validate a bounded source catalogue and resolve a stable error definition."
+    },
+    {
+      "id": "classify-error",
+      "type": "service",
+      "description": "Classify approved source codes and qualify retry advice against trusted outcome facts."
+    },
+    {
+      "id": "normalise-error",
+      "type": "service",
+      "description": "Return a versioned safe result, including sanitisation and separately authorised message parameters and correction references, from explicit source codes, definitions and context."
+    },
+    {
+      "id": "sanitise-error",
+      "type": "service",
+      "description": "Produce distinct bounded public and diagnostic views as part of normalisation, including separately approved diagnostic correlation and cause references; retain compatible legacy calls."
+    },
+    {
+      "id": "prepare-message-reference",
+      "type": "service",
+      "description": "Validate a message key, field, known correction message key and approved parameters for accessible downstream presentation."
+    },
+    {
+      "id": "format-standard-error",
+      "type": "service",
+      "description": "Build bounded RFC 9457 Problem Details from approved public fields and trusted response facts without sending HTTP responses."
+    },
+    {
+      "id": "qualify-retry-advice",
+      "type": "service",
+      "description": "Qualify retry advice from a validated definition and explicit source facts without granting permission to retry or inferring the outcome."
+    }
+  ],
+  "requires": [],
+  "relationships": [],
+  "governingDecisions": [
+    "ADR-0001",
+    "ADR-0004",
+    "ADR-0008",
+    "ADR-0009",
+    "ADR-0010",
+    "ADR-0011",
+    "ADR-0012",
+    "ADR-0016",
+    "ADR-0019"
+  ],
+  "unresolvedRelationships": [],
+  "implementation": [
+    "typescript"
+  ],
+  "deployment": [
+    "in-process"
+  ],
+  "presentation": "none"
+}
